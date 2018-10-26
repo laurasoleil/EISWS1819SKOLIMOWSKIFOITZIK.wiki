@@ -1,0 +1,5 @@
+Welcome to the EISWS1819SKOLIMOWSKIFOITZIK wiki!
+
+ToDo:
+
+
